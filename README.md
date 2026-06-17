@@ -245,7 +245,7 @@ py main.py
 
 ### 4. Acesse a interface
 
-Abra o navegador em: [http://localhost:8000](http://localhost:8000)
+Abra o navegador em: [http://127.0.0.1:8000](http://127.0.0.1:8000)
 
 ---
 
