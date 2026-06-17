@@ -1,0 +1,77 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento Inteligente de Tráfego</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Biblioteca para gráfico (distribuição dos veículos) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1> Monitoramento Inteligente de Tráfego</h1>
+    
+    <!-- STATUS DO SISTEMA -->
+    <div class="status">
+        Status do sistema: <span id="status">Aguardando</span>
+    </div>
+
+    <!-- CARDS DE CONTAGEM - Mostram os veículos detectados -->
+    <div class="cards">
+        <div class="card">
+            <h3>Carros</h3>
+            <p id="cars">0</p>
+        </div>
+        <div class="card">
+            <h3>Motos</h3>
+            <p id="bikes">0</p>
+        </div>
+        <div class="card">
+            <h3>Veículos Largos</h3>
+            <p id="large">0</p>
+        </div>
+        <div class="card">
+            <h3>Total</h3>
+            <p id="total">0</p>
+        </div>
+    </div>
+
+    <!-- ALERTA DE CONGESTIONAMENTO - Fica vermelho/laranja/amarelo quando detectado -->
+    <div class="alerta">
+        <h3>Alerta de Congestionamento</h3>
+        <p id="alerta">Nenhum alerta</p>
+    </div>
+
+    <!-- PAINEL DE CONTROLE - Upload e processamento -->
+    <div class="controle">
+        <h2>Processamento de Vídeo</h2>
+        
+        <div class="control-group">
+            <h3>Upload de Vídeo</h3>
+            <!-- Input escondido que abre ao clicar na área -->
+            <input type="file" id="videoInput" accept="video/mp4, video/avi, video/mov" class="mensagem-input">
+            <button id="btnProcessar" class="control-btn">▶️ Processar Vídeo</button>
+            <!-- Status do processamento -->
+            <div id="videoStatus" class="device-status">Aguardando vídeo</div>
+        </div>
+
+        <!-- Mensagens de feedback (sucesso/erro) aparecem aqui -->
+        <div class="ultima-mensagem" id="ultimaMensagem"></div>
+    </div>
+
+    <!-- VÍDEO PROCESSADO - Player para exibir o resultado -->
+    <div class="video-section">
+        <h3>Vídeo Processado</h3>
+        <video id="outputVideo" controls style="display: none; width: 100%; border-radius: 10px; background: #000;">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+    </div>
+
+    <!-- GRÁFICO DE DISTRIBUIÇÃO - Mostra a proporção de cada tipo de veículo -->
+    <div class="grafico">
+        <h3>Distribuição de Veículos por Categoria</h3>
+        <canvas id="vehicleChart" style="max-height: 400px;"></canvas>
+    </div>
+
+    <!-- Script principal da interface -->
+    <script src="/static/script.js"></script>
+</body>
+</html>

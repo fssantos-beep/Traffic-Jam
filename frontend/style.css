@@ -1,0 +1,153 @@
+/* Gradiente diagonal cobre a tela inteira mesmo em páginas curtas */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 30px;
+}
+
+/* --- Cards de contagem ---------------------------------------------------- */
+
+/* flex-wrap reorganiza em coluna em telas pequenas */
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-5px); } /* feedback visual no hover */
+
+.card h3 { margin: 0 0 10px 0; color: #555; font-size: 16px; }
+.card p  { font-size: 32px; font-weight: bold; margin: 10px 0; color: #667eea; }
+
+/* --- Status e alerta ------------------------------------------------------ */
+
+.status, .alerta {
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 500px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.status   { text-align: center; }
+#status   { font-weight: bold; color: #667eea; }
+.alerta h3 { margin: 0 0 10px 0; color: #333; }
+.alerta p  { margin: 5px 0; font-size: 16px; }
+
+/* --- Painel de upload ----------------------------------------------------- */
+
+.controle {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.controle h2 { margin-top: 0; color: #333; }
+
+/* Borda esquerda colorida destaca a ação principal */
+.control-group {
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    margin-bottom: 15px;
+}
+
+.control-group h3 { margin: 0 0 10px 0; color: #555; }
+
+.control-btn {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.control-btn:hover    { opacity: 0.9; }
+.control-btn:disabled { background: #6c757d; cursor: not-allowed; opacity: 0.6; }
+
+.mensagem-input {
+    width: calc(100% - 20px);
+    padding: 8px 10px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.mensagem-input:focus { outline: none; border-color: #667eea; }
+
+/* Badge "Aguardando / Processando... / Concluído!" ao lado do botão */
+.device-status {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 4px 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #495057;
+}
+
+/* --- Banner de feedback (sucesso / erro) ---------------------------------- */
+
+/* Começa invisível; o JS adiciona a classe "show" para exibir */
+.ultima-mensagem      { margin-top: 10px; padding: 10px; background: #e9ecef;
+                        border-radius: 5px; font-size: 14px; color: #495057; display: none; }
+.ultima-mensagem.show { display: block; }
+.ultima-mensagem.success { background: #d4edda; color: #155724; border-left: 3px solid #28a745; }
+.ultima-mensagem.error   { background: #f8d7da; color: #721c24; border-left: 3px solid #dc3545; }
+
+/* --- Vídeo processado ----------------------------------------------------- */
+
+.video-section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.video-section h3 { margin: 0 0 15px 0; color: #333; text-align: center; }
+
+/* --- Gráfico doughnut ----------------------------------------------------- */
+
+.grafico {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 800px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.grafico h3 { margin: 0 0 20px 0; color: #333; text-align: center; }

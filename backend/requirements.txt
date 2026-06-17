@@ -1,0 +1,21 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+ultralytics
+opencv-python
+numpy
+
+torch
+torchvision
+torchaudio
+ 
+# ATENÇÃO: o ffmpeg NÃO é instalado via pip.
+# Opção 1: Instalar separadamente antes de rodar o projeto.
+#   Windows : https://ffmpeg.org/download.html  (adicione ao PATH)
+#   Ubuntu  : sudo apt install ffmpeg
+#   macOS   : brew install ffmpeg
+
+# Opção 2: Instalar usando chocolatey.
+# Abra o powershell ou cmd como administrador e use:
+# choco install ffmpeg
