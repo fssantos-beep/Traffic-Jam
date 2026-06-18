@@ -72,9 +72,10 @@ O sistema vai além da detecção simples: aplica rastreamento por ID persistent
 
 **Gráficos gerados pelo Ultralytics:*
 
-<img width="2400" height="1200" alt="results" src="https://github.com/user-attachments/assets/7e39a162-9e56-4c52-97ba-a36593229e11" />
+<img width="2400" height="1200" alt="results" src="https://github.com/user-attachments/assets/e9872241-6c2e-4c24-b808-35d1340207db" />
 
-<img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/7a28439b-ee2c-4168-8142-a716bce6fe0d" />
+<img width="3000" height="2250" alt="confusion_matrix" src="https://github.com/user-attachments/assets/3a92db1a-a4be-4aa8-a6b9-b32ab83a3c53" />
+
 
 
 ---
